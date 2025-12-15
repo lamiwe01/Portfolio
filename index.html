@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name • Portfolio</title>  <!-- Fonts -->  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #111a2e;
+      --blue: #38bdf8;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --border: #1f2a44;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #0f1b3d, var(--bg));
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 50px;
+      align-items: center;
+      min-height: 90vh;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56,189,248,.15);
+      color: var(--blue);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 52px;
+      font-weight: 800;
+      margin: 0 0 16px;
+    }
+
+    h1 span { color: var(--blue); }
+
+    .intro {
+      font-size: 18px;
+      line-height: 1.7;
+      color: var(--muted);
+      max-width: 520px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: .2s ease;
+    }
+
+    .btn.primary {
+      background: var(--blue);
+      color: #000;
+    }
+
+    .btn.primary:hover { opacity: .85; }
+
+    .btn.secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .btn.secondary:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, #111a2e, #0c1428);
+      border-radius: 20px;
+      padding: 30px;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 50px rgba(0,0,0,.4);
+    }
+
+    section {
+      margin-top: 100px;
+    }
+
+    section h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    section p.sub {
+      color: var(--muted);
+      max-width: 700px;
+      line-height: 1.6;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      transition: .25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: var(--blue);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    footer {
+      margin-top: 120px;
+      padding: 40px 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      header {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      h1 { font-size: 40px; }
+    }
+  </style></head>
+<body>  <div class="container"><!-- HERO -->
+<header>
+  <div>
+    <div class="tag">Portfolio</div>
+    <h1>Hi, I'm <span>Your Name</span></h1>
+    <p class="intro">
+      A community manager & staff lead focused on building
+      structured, professional, and enjoyable online communities.
+    </p>
+
+    <div class="buttons">
+      <a href="#projects" class="btn primary">View Work</a>
+      <a href="#contact" class="btn secondary">Contact</a>
+    </div>
+  </div>
+
+  <div class="hero-card">
+    <h3>Quick Overview</h3>
+    <p>• 2+ years experience</p>
+    <p>• Staff & Community Management</p>
+    <p>• Minecraft Servers</p>
+    <p>• Based in India</p>
+  </div>
+</header>
+
+<!-- SKILLS -->
+<section>
+  <h2>What I Do</h2>
+  <p class="sub">Areas where I provide the most value</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Staff Management</h3>
+      <p>Hiring, training, moderation systems, and staff coordination.</p>
+    </div>
+    <div class="card">
+      <h3>Community Management</h3>
+      <p>
+        Managing player communities by maintaining a healthy environment,
+        enforcing rules fairly, resolving conflicts, and ensuring players
+        feel heard. Experienced in engagement strategies, announcements,
+        feedback handling, and building long-term trust within communities.
+      </p>
+    </div>
+    <div class="card">
+      <h3>General Management</h3>
+      <p>Operations, leadership structure, and long-term planning.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="projects">
+  <h2>Experience</h2>
+  <p class="sub">Servers and teams I’ve worked with</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Multiverse Studios</h3>
+      <p>Executive</p>
+    </div>
+    <div class="card">
+      <h3>Arcane Realms</h3>
+      <p>Manager</p>
+    </div>
+    <div class="card">
+      <h3>Bingung SMP</h3>
+      <p>Staff Manager Assistant</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="sub">Let’s work together</p>
+
+  <div class="card">
+    Discord: <strong>yourdiscord</strong><br><br>
+    <a class="btn primary" onclick="navigator.clipboard.writeText('yourdiscord')">Copy Discord</a>
+  </div>
+</section>
+
+<footer>
+  © 2025 Your Name • All rights reserved
+</footer>
+
+  </div></body>
+</html>lamiwe • All rights reserved
+  </footer></body>
+</html>
